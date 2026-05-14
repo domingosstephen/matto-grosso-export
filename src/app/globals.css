@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary-50: #fdf9ef;
+  --color-primary-100: #faf0d5;
+  --color-primary-200: #f4deaa;
+  --color-primary-300: #edc974;
+  --color-primary-400: #e5ad3e;
+  --color-primary-500: #C8A24D;
+  --color-primary-600: #b8882a;
+  --color-primary-700: #996824;
+  --color-primary-800: #7d5323;
+  --color-primary-900: #67451f;
+
+  --color-forest-50: #edf5f0;
+  --color-forest-100: #d3e8da;
+  --color-forest-200: #a9d1b8;
+  --color-forest-300: #74b38e;
+  --color-forest-400: #2E7D32;
+  --color-forest-500: #1b6b28;
+  --color-forest-600: #0f5a20;
+  --color-forest-700: #0B3D2E;
+  --color-forest-800: #092e22;
+  --color-forest-900: #071f18;
+
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-inter);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  color: #1a1a1a;
+  background: #ffffff;
 }
